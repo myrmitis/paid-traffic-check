@@ -1,0 +1,6 @@
+__pycache__/
+*.csv
+!demo/campaign.csv
+!demo/internal.csv
+.DS_Store
+.env*
